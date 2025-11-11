@@ -77,10 +77,10 @@
   
   <tr align="center" style="border: none;">
     <td style="padding: 10px 0; border: none;">
-      <a href="https://github.com/aztigICE"><b>@aztigICE (Me)</b></a>
+      <a href="https://github.com/aztigICE"><b>@aztigICE</b></a>
     </td>
     <td style="padding: 10px 0; border: none;">
-      <a href="https://github.com/Smileswawa13"><b>@Smileswawa13</b></a>
+      <a href="https://github.com/Smileswawa13"><b>@Smileswawa13 (Aye)</b></a>
     </td>
     <td style="padding: 10px 0; border: none;">
       <a href="https://github.com/TBuling"><b>@TBuling</b></a>
